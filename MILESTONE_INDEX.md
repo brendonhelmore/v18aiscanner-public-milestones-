@@ -4,70 +4,54 @@
 
 Established through research. Progress demonstrated through testing.
 
-Last updated: 8 December 2026.
+Last updated: 9 December 2026.
+
+## Origins — dates under recovery
+
+The Idea Maker: two early AI development attempts are identified in historical discussions. Original designs and dates remain under recovery.
+
+## 26 May 2026 — Mining Rig
+
+Preserved source code documents early lead processing, worker coordination and maintenance and prestart controls. This establishes implementation, not measured performance.
+
+## June–July 2026 — Historical development
+
+Historical discussions identify intermediate development and controlled testing. Original artifacts remain under review; no performance claims are made.
+
+## 4 August 2026 — Fleet Edition
+
+Preserved source code documents operator-controlled missions, specialist job allocation and strategy recommendations. This establishes implementation, not measured performance.
+
+## September–November 2026 — Research direction
+
+Development planning emphasized reusable modules, specialist teams and controlled research workspaces. These are design directions, not claims of deployment.
+
+## Early December 2026 — Research architecture
+
+Research records describe modular specialist processing and evidence accountability. Further acceptance evidence is under review.
 
 ## 7 December 2026 — Turbo Engine
 
-An experimental specialist analysis architecture designed for high-volume discovery, evidence processing and controlled automation.
+Experimental specialist analysis architecture. Reported earlier controlled synthetic results: 82.1% median scheduler throughput improvement; 26.2× evidence snapshot validation speed improvement; 18× review ingestion speed improvement; 24,480 completed multi-cassette benchmark jobs; 53/53 identity protection checks and 36/36 incremental human-review checks passed. Integrated Turbo runtime verification remains outstanding in the original announcement. The 360,000-job workload across four cassette types was a target, not a completed result in that announcement.
 
-### Reported internal research results
+[Original announcement](https://github.com/brendonhelmore/v18aiscanner-public-milestones-/blob/main/README.md)
 
-| Research milestone | Reported result |
-|---|---:|
-| Adaptive scheduler median throughput improvement | 82.1% |
-| Evidence snapshot validation speed improvement | 26.2× |
-| Review ingestion speed improvement | 18× |
-| Completed multi-cassette benchmark jobs | 24,480 |
-| Mission-wide identity protection checks | 53/53 passed |
-| Incremental human-review checks | 36/36 passed |
+## 7 December 2026 — PKT001
 
-These results relate to earlier controlled synthetic benchmarks and internal verification exercises. They do not establish production performance.
+Reported 29/29 internal runtime acceptance tests passed, covering mandatory packet identification, duplicate production-credit prevention, atomic evidence commitment, process interruption and recovery, persistent accounting and restart integrity. Unidentified packets earn zero production credit. Independent validation and full foundation clearance remain outstanding.
 
-Turbo remains an experimental research prototype awaiting integrated runtime verification.
+[Original announcement](https://github.com/brendonhelmore/v18aiscanner-public-milestones-/blob/main/milestones/2026-12-07-PKT001.md)
 
-The next experimental workload targets 360,000 specialist jobs across four specialist cassette types. This is a research target, not a completed benchmark.
+## 8 December 2026 — Public milestone index
 
-[Original Turbo announcement](README.md)
+Unified public research documentation and matching website section established on a documentation branch; this does not establish website deployment.
 
-## 7 December 2026 — PKT001: Mandatory Packet Accountability
+## Evidence and intellectual property policy
 
-**29/29 internal runtime acceptance tests passed.**
-
-Reported research achievements:
-
-- Mandatory packet identification.
-- Duplicate production-credit prevention.
-- Atomic evidence commitment.
-- Actual process interruption and recovery testing.
-- Persistent production accounting.
-- Restart integrity verification.
-
-Development principle: unidentified packets earn zero production credit.
-
-These results relate to controlled synthetic experiments. Independent validation and full foundation clearance remain outstanding.
-
-[Original PKT001 announcement](milestones/2026-12-07-PKT001.md)
-
-## Evidence and verification policy
-
-Public milestones distinguish internal research results, synthetic benchmarks, runtime acceptance testing, future research targets and independent validation.
-
-Internal test results must not be interpreted as independent certification, production readiness or guaranteed commercial performance.
-
-## Intellectual property protection
-
-This public index presents selected, previously disclosed research outcomes.
-
-Proprietary source code, internal algorithms, specialist sensor designs, cassette configurations, private research datasets and operational infrastructure are excluded.
-
-Publication does not grant access to proprietary implementations or imply an open-source licence.
-
-## Development philosophy
+Internal synthetic tests and reported benchmarks do not constitute independent certification, production readiness or guaranteed commercial performance. Proprietary source code, algorithms, sensor designs, cassette configurations, private datasets and infrastructure are excluded. Publication does not grant access to proprietary implementations or imply an open-source licence.
 
 Build it. Test it. Understand it. Improve it.
 
 **Solid. Fast. Correct. Controlled. Accountable.**
-
-V18AI_SCANNER
 
 https://v18aiscanner.com
