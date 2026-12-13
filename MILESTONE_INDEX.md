@@ -34,17 +34,17 @@ Research records describe modular specialist processing and evidence accountabil
 
 Experimental specialist analysis architecture. Reported earlier controlled synthetic results: 82.1% median scheduler throughput improvement; 26.2× evidence snapshot validation speed improvement; 18× review ingestion speed improvement; 24,480 completed multi-cassette benchmark jobs; 53/53 identity protection checks and 36/36 incremental human-review checks passed. Integrated Turbo runtime verification remains outstanding in the original announcement. The 360,000-job workload across four cassette types was a target, not a completed result in that announcement.
 
-[Original announcement](https://github.com/brendonhelmore/v18aiscanner-public-milestones-/blob/main/README.md)
+[Original announcement](https://github.com/brendonhelmore/v18aiscanner-public-milestones-/blob/65547e19c80cf138df990eafba435c4499cec5a6/README.md)
 
 ## 7 December 2026 — PKT001
 
-Reported 29/29 internal runtime acceptance tests passed, covering mandatory packet identification, duplicate production-credit prevention, atomic evidence commitment, process interruption and recovery, persistent accounting and restart integrity. Unidentified packets earn zero production credit. Independent validation and full foundation clearance remain outstanding.
+Reported 29/29 internal runtime acceptance tests passed in controlled synthetic experiments. The tests covered mandatory packet identification, duplicate production-credit prevention, atomic evidence commitment, process interruption and recovery, persistent accounting and restart integrity. Unidentified packets earn zero production credit. Independent validation and full foundation clearance remain outstanding.
 
-[Original announcement](https://github.com/brendonhelmore/v18aiscanner-public-milestones-/blob/main/milestones/2026-12-07-PKT001.md)
+[Original announcement](https://github.com/brendonhelmore/v18aiscanner-public-milestones-/blob/65547e19c80cf138df990eafba435c4499cec5a6/milestones/2026-12-07-PKT001.md)
 
 ## 8 December 2026 — Public milestone index
 
-Unified public research documentation and matching website section established on a documentation branch; this does not establish website deployment.
+The public milestone index and matching website section were prepared on a documentation branch.
 
 ## Evidence and intellectual property policy
 
