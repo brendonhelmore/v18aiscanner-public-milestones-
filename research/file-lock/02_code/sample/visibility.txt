@@ -1,0 +1,5 @@
+valid | precommit: False | after transaction: True
+receipt error | precommit: False | after transaction: False
+stop after insert | precommit: False | after transaction: False
+outer rollback | precommit: False | after transaction: False
+no finish | precommit: False | after transaction: False

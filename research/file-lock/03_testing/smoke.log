@@ -1,0 +1,22 @@
+{
+  "mode": "smoke",
+  "run": "93cca6498adf4b7cb473afbe5730c49f",
+  "seed": 22052026,
+  "trials": 240,
+  "scenario_seconds": 240,
+  "workers": 5,
+  "simulation_elapsed_s": 0.0447,
+  "including_verification_s": 0.0595,
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "lab_sha256": "e7e07c45abd54aa5ce3ecb538cdfed6a8c05df37b89a0c2fe2b98b6c58e2efff",
+  "totals": {
+    "held": 180,
+    "accepted": 60
+  },
+  "tip": "27ca5e36d7a053c19453f0e1f36bc003fe733dd92fb6589441e65432b58ae306",
+  "weak_faults_accepted": 160,
+  "result": "PASS for this synthetic schedule only",
+  "release": "HOLD"
+}
+Verified results and complete chain {'held': 180, 'accepted': 60}

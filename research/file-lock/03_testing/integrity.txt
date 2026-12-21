@@ -1,0 +1,1 @@
+The original private layered archive SHA-256 manifest was verified before public preparation. The public release has a fresh manifest covering the released files. Historical logs and reported test outputs are otherwise preserved.

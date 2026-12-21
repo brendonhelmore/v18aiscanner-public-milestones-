@@ -1,0 +1,21 @@
+{
+  "mode": "fast",
+  "run": "a46486d9cac440919257759e69963bbf",
+  "seed": 22052026,
+  "trials": 28800,
+  "scenario_seconds": 28800,
+  "workers": 5,
+  "simulation_elapsed_s": 3.8177,
+  "including_verification_s": 5.407,
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "lab_sha256": "e7e07c45abd54aa5ce3ecb538cdfed6a8c05df37b89a0c2fe2b98b6c58e2efff",
+  "totals": {
+    "held": 21600,
+    "accepted": 7200
+  },
+  "tip": "4c93ecdac5e6261a6147e93ad395614962fbf1f8ae504080beed3a000cec84a8",
+  "weak_faults_accepted": 19200,
+  "result": "PASS for this synthetic schedule only",
+  "release": "HOLD"
+}

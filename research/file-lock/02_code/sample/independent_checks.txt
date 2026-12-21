@@ -1,0 +1,16 @@
+test_altered_trial (__main__.Tests.test_altered_trial) ... ok
+test_compound_failure (__main__.Tests.test_compound_failure) ... ok
+test_false_count (__main__.Tests.test_false_count) ... ok
+test_false_table (__main__.Tests.test_false_table) ... ok
+test_fixture_not_from_generator (__main__.Tests.test_fixture_not_from_generator) ... ok
+test_missing_receipt (__main__.Tests.test_missing_receipt) ... ok
+test_racing_writers (__main__.Tests.test_racing_writers) ... ok
+test_real_time_path_short (__main__.Tests.test_real_time_path_short) ... ok
+test_rollback (__main__.Tests.test_rollback) ... ok
+test_stale_output (__main__.Tests.test_stale_output) ... ok
+test_truncation (__main__.Tests.test_truncation) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 24.417s
+
+OK

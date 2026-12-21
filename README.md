@@ -10,12 +10,13 @@ Website: [v18aiscanner.com](https://v18aiscanner.com)
 
 | Date | Notice | Evidence status |
 | --- | --- | --- |
+| 21 December 2026 | [Dream Testing Team — File Lock research](research/file-lock/README.md) | Public synthetic reproduction; 86,400 designed checks; independent review pending |
 | 17 December 2026 | [BONANZA — Expansion Under Control](milestones/2026-12-17-BONANZA-PROPOSED-EXPANSION-ARCHITECTURE.md) | Proposed architecture — not yet tested |
 | 15 December 2026 | [Historical Codex V12Z recovery](milestones/2026-12-15-CODEX-V12Z-RECOVERY.md) | Historical acceptance and December integrity verification |
 | 7 December 2026 | [PKT001 — Every packet counts, but only once](milestones/2026-12-07-PKT001.md) | Controlled synthetic runtime acceptance |
 | 7 December 2026 | Turbo Engine — The Zoo is going Turbo (full announcement below) | Research prototype; earlier synthetic benchmarks |
 
-All four public notices are reproduced below. The linked milestone files remain the original public records. Research results are not claims of production readiness or independent validation.
+Earlier public notices are reproduced below; the File Lock project is available through its linked research directory. The linked milestone files remain the original public records. Research results are not claims of production readiness or independent validation.
 
 ---
 
